@@ -1,4 +1,4 @@
--- Vehicle Collector, v0.1. Cherax 5.53.1 / Enhanced trial.
+-- Vehicle Collector, v0.1. Cherax 5.53.1 / Enhanced
 -- Never selects a garage or overwrites a slot. Confirm actual ownership manually.
 local TITLE = "Vehicle Collector Test"
 local models = {"adder", "autarch", "banshee", "bullet", "cheetah"}
