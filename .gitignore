@@ -1,0 +1,13 @@
+# Generated release packages and local preview downloads.
+/dist/
+__pycache__/
+**/VehicleCollectorImages/
+
+# Personal collector data and temporary downloads must not be committed.
+**/VehicleCollector_state*.txt
+**/VehicleCollector_Test_state.txt
+**/VehicleCollector_before_reset.txt
+**/VehicleCollector_report.txt
+**/VehicleCollector_Test_report.txt
+**/VehicleCollector_log.txt
+**/VehicleCollectorImages/*.tmp
